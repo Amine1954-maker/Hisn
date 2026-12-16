@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HISN – Cyber-hygiène pour TPE/PME</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg viewBox="-1.3 -1.3 2.6 2.6" width="40" height="40" aria-hidden="true"><polygon points="0,-1 .9,-.78 .9,-.25 0,1 -.9,-.25 -.9,-.78" fill="#0B1F3A" stroke="#12B5A6" stroke-width=".12" transform="scale(1,-1)"/><circle cx="0" cy="-.28" r=".2" fill="#F5A623"/><polygon points="-.1,-.18 .1,-.18 .17,.5 -.17,.5" fill="#F5A623"/></svg>
+    <div><strong>HISN</strong> <span class="ar">حصن</span><small id="tagline"></small></div>
+  </div>
+  <nav class="lang" aria-label="Langue / اللغة">
+    <button data-lang="fr" class="on">Français</button><button data-lang="ar">العربية</button>
+  </nav>
+</header>
+
+<main>
+  <section class="card" id="step1">
+    <h2 data-i="s1_title"></h2>
+    <p data-i="s1_intro"></p>
+    <form id="domainForm" class="row">
+      <input id="domainInput" type="text" inputmode="url" autocomplete="off" maxlength="300" placeholder="exemple.dz" aria-label="domain">
+      <button type="submit" class="btn" data-i="s1_btn"></button>
+    </form>
+    <p id="domainErr" class="err" hidden></p>
+    <div id="verifyBox" hidden>
+      <p data-i="s1_how"></p>
+      <div class="method"><h3 data-i="s1_dns"></h3>
+        <dl><dt>Type</dt><dd>TXT</dd><dt data-i="s1_name"></dt><dd><code id="dnsName"></code></dd><dt data-i="s1_value"></dt><dd><code id="dnsValue"></code></dd></dl></div>
+      <div class="method"><h3 data-i="s1_file"></h3>
+        <dl><dt>URL</dt><dd><code id="fileUrl"></code></dd><dt data-i="s1_content"></dt><dd><code id="fileContent"></code></dd></dl></div>
+      <button id="verifyBtn" class="btn" data-i="s1_verify"></button>
+      <span id="verifyMsg" class="msg" role="status"></span>
+    </div>
+  </section>
+
+  <section class="card" id="step2" hidden>
+    <h2 data-i="s2_title"></h2>
+    <p data-i="s2_intro"></p>
+    <button id="scanBtn" class="btn" data-i="s2_btn"></button>
+    <span id="scanMsg" class="msg" role="status"></span>
+    <div id="report" hidden>
+      <div class="scorebox"><svg id="gauge" viewBox="0 0 200 120" width="260" height="156" role="img"></svg>
+        <div><div id="levelLabel" class="level"></div><div id="scanMeta" class="meta"></div>
+          <button id="printBtn" class="btn ghost" data-i="s2_print"></button></div></div>
+      <div id="cats" class="cats"></div>
+      <h3 data-i="s2_findings"></h3>
+      <ul id="findings" class="findings"></ul>
+    </div>
+  </section>
+
+  <section class="card" id="step3">
+    <h2 data-i="s3_title"></h2>
+    <p data-i="s3_intro"></p>
+    <textarea id="msgInput" rows="4" maxlength="2000" data-ph="s3_ph"></textarea>
+    <div class="row wrap"><button id="msgBtn" class="btn" data-i="s3_btn"></button>
+      <span class="muted" data-i="s3_examples"></span>
+      <button class="chip" data-ex="0" data-i="ex0"></button><button class="chip" data-ex="1" data-i="ex1"></button><button class="chip" data-ex="2" data-i="ex2"></button></div>
+    <div id="msgResult" hidden>
+      <div class="riskbar"><div id="riskFill"></div></div>
+      <div id="riskText" class="level"></div>
+      <p id="riskAdvice"></p>
+      <ul id="reasons"></ul>
+    </div>
+  </section>
+</main>
+<footer class="foot"><span data-i="foot"></span></footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

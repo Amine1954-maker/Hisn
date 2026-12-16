@@ -1,0 +1,15 @@
+{
+  "_note": "Domaines officiels utilisés pour détecter l'usurpation de marque. À vérifier et compléter avant mise en production.",
+  "brands": {
+    "poste":    {"keywords": ["poste", "algérie poste", "algerie poste", "baridimob", "edahabia", "ccp", "بريد الجزائر", "بريدي موب", "الذهبية"], "domains": ["poste.dz"]},
+    "ooredoo":  {"keywords": ["ooredoo"], "domains": ["ooredoo.dz"]},
+    "djezzy":   {"keywords": ["djezzy"], "domains": ["djezzy.dz"]},
+    "mobilis":  {"keywords": ["mobilis"], "domains": ["mobilis.dz"]},
+    "at":       {"keywords": ["algérie télécom", "algerie telecom", "اتصالات الجزائر"], "domains": ["algerietelecom.dz"]},
+    "satim":    {"keywords": ["satim", "cib"], "domains": ["satim.dz"]},
+    "sonelgaz": {"keywords": ["sonelgaz", "سونلغاز"], "domains": ["sonelgaz.dz"]},
+    "seaal":    {"keywords": ["seaal"], "domains": ["seaal.dz"]},
+    "yassir":   {"keywords": ["yassir"], "domains": ["yassir.com", "yassir.dz"]},
+    "facebook": {"keywords": ["facebook", "instagram", "whatsapp", "meta"], "domains": ["facebook.com", "instagram.com", "whatsapp.com", "meta.com", "fb.com"]}
+  }
+}
